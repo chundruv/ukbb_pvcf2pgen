@@ -58,32 +58,28 @@
       "label": "outdir",
       "class": "string",
       "optional": false,
-      "default": false,
-      "help": "Output directory"
+      "help": "Project folder for output; per-chunk pgen/pvar/psam are written to <outdir>/<chrom>/"
     },
     {
       "name": "mingq",
       "label": "mingq",
       "class": "string",
       "optional": false,
-      "default": false,
-      "help": "Minimum GQ"
+      "help": "Minimum GQ: genotypes with GQ below this value are set to missing (plink2 --vcf-min-gq)"
     },
     {
       "name": "mindp",
       "label": "mindp",
       "class": "string",
       "optional": false,
-      "default": false,
-      "help": "Minimum DP"
+      "help": "Minimum depth = sum of FORMAT/LAD (missing LAD counts as 0): genotypes below this value are set to missing; haploid calls use ceil(value/2) (plink2 --vcf-min-lad)"
     },
     {
       "name": "maxmiss",
       "label": "maxmiss",
       "class": "string",
       "optional": false,
-      "default": false,
-      "help": "Maximum genotype missingness per variant"
+      "help": "Maximum genotype missingness per variant after genotype filtering; variants above this are removed (plink2 --geno)"
     }
   ],
   "outputSpec": [
